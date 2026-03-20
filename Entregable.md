@@ -1,0 +1,22 @@
+# 2. Modelo Verbal
+
+## Descripción:
+
+Huellitas es una plataforma de comercio electrónico especializada en el sector de mascotas. El sistema permite la gestión y venta en línea de productos para diversos animales domésticos (perros, gatos, conejos, entre otros), centralizando la oferta de accesorios, alimentos y artículos de cuidado en un solo lugar.
+
+## Alcance:
+
+El proyecto abarca desde la gestión del inventario por parte de un administrador hasta la experiencia de compra del usuario final. Incluye: Módulo de autenticación (Login) para usuarios y administradores, catálogo interactivo con filtrado de productos, carrito de compras y simulación de proceso de pago, generación de comprobantes de pago o recibos digitales en formato básico, y panel administrativo para el mantenimiento de productos y categorías (CRUDs).
+
+## Actores Involucrados:
+
+- Cliente: Persona que busca productos para sus mascotas, navega por el catálogo, gestiona su carrito y realiza pedidos.
+- Administrador: Encargado de la gestión del catálogo, actualización de stock, precios y supervisión de las ventas realizadas.
+
+## Beneficio de la Propuesta:
+
+La plataforma brinda una experiencia de compra práctica, segura y accesible, eliminando la necesidad de desplazamiento físico para los dueños de mascotas. Para el dueño del negocio, ofrece una herramienta automatizada para controlar su inventario y expandir su mercado a través de la web.
+
+***
+
+# 4. Diagrama de Arquitectura
