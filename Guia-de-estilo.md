@@ -6,7 +6,7 @@ Para garantizar que el código de Huellitas Petshop sea limpio, profesional y f�
 Utilizaremos el estándar PSR-12, que es el más utilizado en la comunidad de PHP moderno. Esto garantiza que el proyecto tenga una estructura visual uniforme, facilitando las revisiones de código y el mantenimiento a largo plazo.
 
 ## 2. Flujo de Trabajo para el Equipo
-Como el proyecto utiliza Laravel 12.x, el arquitecto ya ha dejado la herramienta preconfigurada en el repositorio. Es responsabilidad de cada integrante seguir las indicaciones de configuración del entorno de trabajo propuesto en el README.txt la primera vez que trabaja con el proyecto y luego estos pasos:
+Como el proyecto utiliza Laravel 12.x, el arquitecto ya ha dejado la herramienta preconfigurada en el repositorio. Es responsabilidad de cada integrante seguir las indicaciones de configuración del entorno de trabajo propuesto en el README.md la primera vez que trabaja con el proyecto y luego estos pasos:
 
 - Ejecución Obligatoria: Antes de realizar cualquier `git commit` o `push` al repositorio de GitHub, cada programador debe ejecutar el siguiente comando en su terminal:
 `./vendor/bin/pint`
