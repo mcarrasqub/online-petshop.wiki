@@ -1,5 +1,7 @@
 # 1. Logo del Equipo
-<img width="2360" height="1640" alt="Diseño sin título (1)" src="https://github.com/user-attachments/assets/0e8f2c67-1b1a-454b-b30e-070aac66b522"/>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0e8f2c67-1b1a-454b-b30e-070aac66b522" width="500">
+</p>
 
 ***
 
