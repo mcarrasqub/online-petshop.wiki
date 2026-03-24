@@ -11,7 +11,7 @@ El proyecto abarca desde la gestión del inventario por parte de un administrado
 ## Actores Involucrados:
 
 - Cliente: Persona que busca productos para sus mascotas, navega por el catálogo, gestiona su carrito y realiza pedidos.
-- Administrador: Encargado de la gestión del catálogo, actualización de stock, precios y supervisión de las ventas realizadas.
+- Administrador: Encargado de la gestión del catálogo, actualización de stock, precios y categorías de productos.
 
 ## Beneficio de la Propuesta:
 
@@ -20,3 +20,5 @@ La plataforma brinda una experiencia de compra práctica, segura y accesible, el
 ***
 
 # 4. Diagrama de Arquitectura
+
+<img width="833" height="824" alt="image" src="https://github.com/user-attachments/assets/1834fb7e-1629-42d4-abb8-ade7088a7578" />
