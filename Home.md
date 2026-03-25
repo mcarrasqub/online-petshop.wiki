@@ -16,5 +16,5 @@ Huellitas es una plataforma web desarrollada bajo el patrón de arquitectura MVC
 ## [Guía de estilo de programación](./Guia-de-estilo)
 ## [Reglas de programación](./Reglas-de-programacion)
 
-##[Funcionalidades interesantes](./Funcionalidades-interesantes)
-##[Pantallazos](./Pantallazos)
+## [Funcionalidades interesantes](./Funcionalidades-interesantes)     
+## [Pantallazos](./Pantallazos)
