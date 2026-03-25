@@ -26,6 +26,9 @@ La plataforma brinda una experiencia de compra práctica, segura y accesible, el
 
 # 3. Diagrama de Clases
 
+<img width="1267" height="801" alt="image" src="https://github.com/user-attachments/assets/33caf90a-9022-45a2-90ec-64ed0924f873" />
+
+
 # 4. Diagrama de Arquitectura
 
 <img width="833" height="824" alt="image" src="https://github.com/user-attachments/assets/1834fb7e-1629-42d4-abb8-ade7088a7578" />
