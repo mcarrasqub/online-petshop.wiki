@@ -126,6 +126,8 @@ c. Este comando borra toda la base de datos y la reconstruye desde cero según l
 
 Importante: Esta estrategia es eficiente mientras no haya datos de producción que preservar. Permite mantener los archivos de migración limpios y actualizados.
 
-- ### **Consultas Seguras con Eloquent o Query Builder:** Todas las interacciones con la base de datos (leer, insertar, actualizar, borrar datos) deben realizarse exclusivamente a través del ORM Eloquent o del Query Builder de Laravel.
+- ### **Consultas Seguras con Eloquent o Query Builder:** 
+
+Todas las interacciones con la base de datos (leer, insertar, actualizar, borrar datos) deben realizarse exclusivamente a través del ORM Eloquent o del Query Builder de Laravel.
 
 Justificación: Esto nos protege automáticamente contra ataques de inyección SQL, ya que Laravel se encarga de sanitizar los datos. Se prohíbe el uso de consultas SQL crudas (como DB::raw()).
