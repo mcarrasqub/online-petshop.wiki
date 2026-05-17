@@ -41,7 +41,7 @@
  
 Todo el código PHP debe cumplir con el estándar de codificación [PSR-12 (Extended Coding Style)](https://www.php-fig.org/psr/psr-12/). Esto asegura un estilo de código uniforme en todo el proyecto.
  
-> 💡 Ejecutar `./vendor/bin/pint` desde la raíz del proyecto aplica PSR-12 automáticamente.
+>  Ejecutar `./vendor/bin/pint` desde la raíz del proyecto aplica PSR-12 automáticamente.
  
 ---
  
@@ -49,13 +49,13 @@ Todo el código PHP debe cumplir con el estándar de codificación [PSR-12 (Exte
  
 Nombres de variables, métodos, clases, comentarios y nombres de columnas en la base de datos deben estar en **inglés**, para mantener un estándar internacional y facilitar la colaboración.
  
-❌ **Incorrecto:**
+ **Incorrecto:**
 ```php
 $mascota = Pet::find($id);
 public function obtenerNombre(): string { }
 ```
  
-✅ **Correcto:**
+ **Correcto:**
 ```php
 $pet = Pet::find($id);
 public function getName(): string { }
@@ -67,13 +67,13 @@ public function getName(): string { }
  
 Toda configuración sensible o específica del entorno (credenciales de base de datos, claves de API, URLs de servicios) debe gestionarse **exclusivamente** a través del archivo `.env`. Nunca se deben "hardcodear" estos valores en el código.
  
-❌ **Prohibido:**
+ **Prohibido:**
 ```php
 $db = new Connection('mysql', 'root', 'password123', 'huellitas_db');
 $apiKey = 'sk-abc123xyz';
 ```
  
-✅ **Correcto:**
+ **Correcto:**
 ```php
 $apiKey = env('PAYMENT_API_KEY');
 // O mejor aún, a través de config():
@@ -86,7 +86,7 @@ $apiKey = config('services.payment.key');
  
 Se debe favorecer la **inyección de dependencias** en los constructores o métodos de los controladores para resolver clases y servicios, en lugar de instanciarlos manualmente. Esto promueve un código desacoplado y fácil de probar.
  
-❌ **Incorrecto:**
+ **Incorrecto:**
 ```php
 public function save(Request $request): RedirectResponse
 {
@@ -95,7 +95,7 @@ public function save(Request $request): RedirectResponse
 }
 ```
  
-✅ **Correcto:**
+ **Correcto:**
 ```php
 public function __construct(private readonly MailService $mailer) {}
  
@@ -117,7 +117,7 @@ Los controladores son **simples**. Su único trabajo es coordinar: reciben la pe
  
 Todo lo que la vista necesita va dentro de un array `$viewData`. Ni más, ni menos.
  
-❌ **Incorrecto:**
+ **Incorrecto:**
 ```php
 public function index(): View
 {
@@ -126,7 +126,7 @@ public function index(): View
 }
 ```
  
-✅ **Correcto:**
+ **Correcto:**
 ```php
 public function index(): View
 {
@@ -146,7 +146,7 @@ public function index(): View
  
 El controlador no valida. Punto.
  
-❌ **Prohibido:**
+ **Prohibido:**
 ```php
 public function save(Request $request): RedirectResponse
 {
@@ -157,7 +157,7 @@ public function save(Request $request): RedirectResponse
 }
 ```
  
-✅ **Correcto:**
+ **Correcto:**
 ```php
 public function save(SavePetRequest $request): RedirectResponse
 {
@@ -172,12 +172,12 @@ public function save(SavePetRequest $request): RedirectResponse
  
 Nunca accedas directamente a una propiedad. Siempre usa el getter correspondiente.
  
-❌ **Incorrecto:**
+ **Incorrecto:**
 ```php
 $viewData['title'] = $pet->name; // Acceso directo — prohibido
 ```
  
-✅ **Correcto:**
+ **Correcto:**
 ```php
 $viewData['title'] = $pet->getName(); // A través del getter
 ```
@@ -188,7 +188,7 @@ $viewData['title'] = $pet->getName(); // A través del getter
  
 Parámetros, retornos, variables. No hay excusas.
  
-✅ **Correcto:**
+ **Correcto:**
 ```php
 public function index(): View { }
 public function show(int $id): View { }
@@ -231,13 +231,13 @@ Los modelos representan las tablas de la base de datos. Todo acceso a sus atribu
  
 ### 2.1 Getters y setters siempre — nunca acceso directo
  
-❌ **Prohibido:**
+ **Prohibido:**
 ```php
 $pet->name = "Firulais";
 $name = $pet->name;
 ```
  
-✅ **Correcto:**
+ **Correcto:**
 ```php
 // Getter
 $name = $pet->getName();
@@ -246,9 +246,9 @@ $name = $pet->getName();
 $pet->setName("Firulais");
 ```
  
-> 📐 **El orden en que se declaran los getters y setters dentro del modelo debe seguir exactamente el orden definido en el diagrama de clases del proyecto.**
+>  **El orden en que se declaran los getters y setters dentro del modelo debe seguir exactamente el orden definido en el diagrama de clases del proyecto.**
  
-> ⚠️ **Excepción — `setId`:** Los modelos deben definir `getId()` pero **nunca `setId()`**. El identificador es autoincrementado por la base de datos y no debe modificarse manualmente.
+>  **Excepción — `setId`:** Los modelos deben definir `getId()` pero **nunca `setId()`**. El identificador es autoincrementado por la base de datos y no debe modificarse manualmente.
  
 **Estructura estándar:**
 ```php
@@ -292,7 +292,7 @@ class Pet extends Model
 }
 ```
  
-> 💡 **¿Por qué?** Sin `$fillable`, cualquier campo del formulario podría sobrescribir datos sensibles en la base de datos.
+>  **¿Por qué?** Sin `$fillable`, cualquier campo del formulario podría sobrescribir datos sensibles en la base de datos.
  
 ---
  
@@ -300,7 +300,7 @@ class Pet extends Model
  
 Ayuda a tus compañeros a entender qué contiene el modelo sin tener que revisar la migración.
  
-> 📐 **El orden de los atributos en el PHPDoc debe seguir exactamente el orden en que fueron definidos en el diagrama de clases del proyecto.** Esto aplica también para los getters y setters (ver regla 2.1).
+>  **El orden de los atributos en el PHPDoc debe seguir exactamente el orden en que fueron definidos en el diagrama de clases del proyecto.** Esto aplica también para los getters y setters (ver regla 2.1).
  
 ```php
 /**
@@ -362,13 +362,13 @@ Las vistas muestran información al usuario. Todo llega a través de `$viewData`
  
 ### 3.1 Toda vista extiende `layouts.app`
  
-❌ **Incorrecto:**
+ **Incorrecto:**
 ```blade
 <h1>Mascotas</h1>
 <p>Lista de mascotas disponibles</p>
 ```
  
-✅ **Correcto:**
+ **Correcto:**
 ```blade
 @extends('layouts.app')
  
@@ -384,10 +384,10 @@ Las vistas muestran información al usuario. Todo llega a través de `$viewData`
  
 ### 3.2 Todos los archivos son `.blade.php`
  
-❌ **Incorrecto:**
+ **Incorrecto:**
 - `pets.html`
 - `pets.php`
-✅ **Correcto:**
+ **Correcto:**
 - `pets.blade.php`
 ---
  
@@ -456,7 +456,7 @@ return view('pet.index')->with('viewData', $viewData);
  
 El controlador prepara todo. La vista solo muestra.
  
-❌ **Incorrecto:**
+ **Incorrecto:**
 ```blade
 @php
     $isAdult = $pet->getAge() >= 2;
@@ -464,7 +464,7 @@ El controlador prepara todo. La vista solo muestra.
 @endphp
 ```
  
-✅ **El controlador lo prepara:**
+ **El controlador lo prepara:**
 ```php
 $viewData['ageLabel'] = $pet->getAge() >= 2 ? 'Adulto' : 'Cachorro';
 ```
@@ -478,13 +478,13 @@ $viewData['ageLabel'] = $pet->getAge() >= 2 ? 'Adulto' : 'Cachorro';
  
 ### 3.7 Accede a modelos con getters también en vistas
  
-✅ **Correcto:**
+ **Correcto:**
 ```blade
 <p>{{ $viewData['pet']->getName() }}</p>
 <p>{{ $viewData['pet']->getBreed() }}</p>
 ```
  
-❌ **Incorrecto:**
+ **Incorrecto:**
 ```blade
 <p>{{ $viewData['pet']->name }}</p>         {{-- Acceso directo --}}
 <p>{{ $viewData['pet']['name'] }}</p>       {{-- Acceso como array --}}
@@ -500,14 +500,14 @@ Las rutas mapean URLs a métodos de controladores. Nada más.
  
 ### 4.1 Toda ruta apunta a un controlador
  
-❌ **Prohibido:**
+ **Prohibido:**
 ```php
 Route::get('/pets', function () {
     return view('pet.index');
 });
 ```
  
-✅ **Correcto:**
+ **Correcto:**
 ```php
 Route::get('/pets', 'App\Http\Controllers\PetController@index')->name('pet.index');
 ```
@@ -659,14 +659,14 @@ use Illuminate\Http\RedirectResponse;
  
 ### 8.3 Nombres de variables claros y descriptivos
  
-❌ **Incorrecto:**
+ **Incorrecto:**
 ```php
 $p = Pet::all();
 $r = AdoptionRequest::find($id);
 $s = $request->input('status');
 ```
  
-✅ **Correcto:**
+ **Correcto:**
 ```php
 $pets = Pet::all();
 $adoptionRequest = AdoptionRequest::find($id);
@@ -698,11 +698,11 @@ git commit -m "feat: descripción del cambio"
 git push
 ```
  
-> ⚠️ Un PR sin Pint es un PR rechazado.
+>  Un PR sin Pint es un PR rechazado.
  
 ---
  
-## ✅ Checklist Antes de Commit
+##  Checklist Antes de Commit
  
 Antes de abrir un PR, confirma que cumples todo esto:
  
@@ -724,7 +724,7 @@ Antes de abrir un PR, confirma que cumples todo esto:
 - [ ] Ejecuté `./vendor/bin/pint` **desde la raíz del proyecto**
 ---
  
-## 🚨 Violaciones Automáticas (Rechazo Inmediato)
+##  Violaciones Automáticas (Rechazo Inmediato)
  
 Si encuentras cualquiera de estas situaciones en un PR, recházalo sin dudarlo:
  
