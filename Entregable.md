@@ -31,7 +31,7 @@ La plataforma brinda una experiencia de compra práctica, segura y accesible, el
 
 # 4. Diagrama de Arquitectura
 
-<img width="1200" height="600" alt="DiagramaArquitectura drawio" src="https://github.com/user-attachments/assets/f20ceb15-76c5-4376-bb00-46e750f1d022" />
+<img width="2502" height="600" alt="DiagramaArquitectura drawio (1)" src="https://github.com/user-attachments/assets/b4f26041-da61-4611-89ca-8704598b7c1d" />
 
 
 ***
