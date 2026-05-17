@@ -138,7 +138,7 @@ public function index(): View
 }
 ```
  
-> 💡 **¿Por qué?** Porque la vista sabe que todo llega en `$viewData`. No hay sorpresas, no hay variables sueltas.
+>  **¿Por qué?** Porque la vista sabe que todo llega en `$viewData`. No hay sorpresas, no hay variables sueltas.
  
 ---
  
@@ -196,7 +196,7 @@ public function save(SavePetRequest $request): RedirectResponse { }
 public function update(UpdatePetRequest $request, int $id): RedirectResponse { }
 ```
  
-❌ **Prohibido:**
+ **Prohibido:**
 ```php
 public function index() { }       // Sin tipo de retorno
 public function show($id) { }     // Sin tipo en parámetro
@@ -419,14 +419,14 @@ return view('pet.index')->with('viewData', $viewData);
  
 ### 3.4 Nunca abras/cierres PHP
  
-❌ **Prohibido:**
+ **Prohibido:**
 ```blade
 <?php echo $pet->getName(); ?>
 <?php $species = 'Perro'; ?>
 <?php foreach ($pets as $p) { } ?>
 ```
  
-✅ **Usa Blade:**
+ **Usa Blade:**
 ```blade
 {{ $pet->getName() }}
  
