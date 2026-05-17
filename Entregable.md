@@ -31,7 +31,7 @@ La plataforma brinda una experiencia de compra práctica, segura y accesible, el
 
 # 4. Diagrama de Arquitectura
 
-<img width="1767" height="601" alt="HuellitasDiagram drawio" src="https://github.com/user-attachments/assets/d176daae-d66f-4a70-94a0-ca968c31567f" />
+<img width="2501" height="1272" alt="DiagramaArquitectura drawio" src="https://github.com/user-attachments/assets/f20ceb15-76c5-4376-bb00-46e750f1d022" />
 
 
 ***
